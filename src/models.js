@@ -101,6 +101,8 @@ window.MODELS = {
       "dashscope": "qwen3.5-plus" , "nanogpt": "qwen/qwen3.5-plus"}},
     { "name": "qwen3.6-plus", "format": "openai", "maxContext": 128000, "vision": true, "from": {
       "dashscope": "qwen3.6-plus" }},
+    { "name": "glm-5.4", "format": "openai", "maxContext": 131072, "vision": true, "from": {
+      "zhipu": "glm-5.4", "openrouter": "z-ai/glm-5.4" , "nanogpt": "z-ai/glm-5.4"}},
     { "name": "glm-5.3", "format": "openai", "maxContext": 131072, "vision": true, "from": {
       "zhipu": "glm-5.3", "openrouter": "z-ai/glm-5.3" , "nanogpt": "z-ai/glm-5.3"}},
     { "name": "glm-5.3-flash", "format": "openai", "maxContext": 131072, "vision": true, "from": {
@@ -117,6 +119,8 @@ window.MODELS = {
       "moonshot": "kimi-k3", "openrouter": "moonshotai/kimi-k3" , "nanogpt": "moonshotai/kimi-k3"}},
     { "name": "kimi-k2.5", "format": "openai", "maxContext": 256000, "vision": true, "from": {
       "moonshot": "kimi-k2.5", "openrouter": "moonshotai/kimi-k2.5", "dashscope": "kimi-k2.5" , "nanogpt": "moonshotai/kimi-k2.5"}},
+    { "name": "MiniMax-M4", "format": "openai", "maxContext": 256000, "vision": false, "from": {
+      "minimax": "MiniMax-M4", "openrouter": "minimax/minimax-m4" , "nanogpt": "minimax/minimax-m4"}},
     { "name": "MiniMax-M3.1-flash", "format": "openai", "maxContext": 256000, "vision": false, "from": {
       "minimax": "MiniMax-M3.1-flash", "openrouter": "minimax/minimax-m3.1-flash" , "nanogpt": "minimax/minimax-m3.1-flash"}},
     { "name": "MiniMax-M3", "format": "openai", "maxContext": 256000, "vision": false, "from": {
